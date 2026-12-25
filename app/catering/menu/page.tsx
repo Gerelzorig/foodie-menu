@@ -79,6 +79,14 @@ const Menu = () => {
         <div className="w-full aspect-[4/5] relative">
           <Image
             className="w-full"
+            src="/catering/catering.jpeg"
+            alt="swiper"
+            preview={false}
+          />
+        </div>
+        <div className="w-full aspect-[4/5] relative">
+          <Image
+            className="w-full"
             src="/catering/1.png"
             alt="swiper"
             preview={false}
@@ -135,6 +143,14 @@ const Menu = () => {
         <div className="w-full aspect-[4/5] relative">
           <Image
             className="w-full"
+            src="/catering/8.png"
+            alt="swiper"
+            preview={false}
+          />
+        </div>
+        <div className="w-full aspect-[4/5] relative">
+          <Image
+            className="w-full"
             src="/catering/9.png"
             alt="swiper"
             preview={false}
@@ -144,14 +160,6 @@ const Menu = () => {
           <Image
             className="w-full"
             src="/catering/10.png"
-            alt="swiper"
-            preview={false}
-          />
-        </div>
-        <div className="w-full aspect-[4/5] relative">
-          <Image
-            className="w-full"
-            src="/catering/10_1.png"
             alt="swiper"
             preview={false}
           />
@@ -184,6 +192,14 @@ const Menu = () => {
           <Image
             className="w-full"
             src="/catering/14.png"
+            alt="swiper"
+            preview={false}
+          />
+        </div>
+        <div className="w-full aspect-[4/5] relative">
+          <Image
+            className="w-full"
+            src="/catering/15.png"
             alt="swiper"
             preview={false}
           />
@@ -247,7 +263,7 @@ const Menu = () => {
         <div className="w-full aspect-[4/5] relative">
           <Image
             className="w-full"
-            src="/catering/24.png"
+            src="/catering/23.png"
             alt="swiper"
             preview={false}
           />
